@@ -94,8 +94,11 @@ function generateScramble()
         const index = window.recaps.indexOf(zbllCase);
         window.recaps.splice(index, 1);
     }
-    var alg = inverse_scramble(randomElement(zbllCase.algs));
-    var finalAlg = applyRotationButLessB(alg);
+
+    do{
+        var alg = inverse_scramble(randomElement(zbllCase.algs));
+        var finalAlg = applyRotationButLessB(alg);
+    }while(finalAlg == window.lastScramble);
 
     window.lastScramble = finalAlg;
     window.lastZbllCase = zbllCase;
