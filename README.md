@@ -28,3 +28,7 @@ For contributing, follow the "fork-and-pull" Git workflow.
  3. **Commit** changes to your own branch
  4. **Push** your work back up to your fork
  5. Submit a **Pull request** so that I can review your changes
+
+## License
+
+The [MIT License](LICENSE) covers the trainer’s original code and all of its scrambles. Third-party materials retain their original licenses.
